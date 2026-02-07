@@ -1,0 +1,18 @@
+[
+  {
+    "Contractor_ID": "test_yogyabano_001",
+    "Date_Added": "2026-02-06",
+    "Company_Name": "Yogyabano Construction LLC",
+    "Website": "https://yogyabano.com",
+    "Primary_Email": "siva.cotipalli@yogyabano.com",
+    "Phone": "+1-555-0100",
+    "Address": "123 Business Plaza",
+    "City": "New York",
+    "State": "NY",
+    "ZIP": "10001",
+    "Certification_Type": "MWBE",
+    "Specialties": "Commercial construction, bridge rehabilitation, highway projects",
+    "Data_Source": "Test Contractor",
+    "Demo_Status": "New"
+  }
+]

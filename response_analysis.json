@@ -1,0 +1,156 @@
+[
+  {
+    "contractor": "PowerOne Electrical Contracting Inc.",
+    "email": "pwrone@yahoo.com",
+    "response": "Thanks for reaching out. We're actually in the process of bidding on a $3.5M commercial electrical project in Manhattan that requires performance and payment bonds. Our current surety is being slow to respond. Can you help us get bonded quickly? We need to submit the bid in 2 weeks.\n\nAlso, what are your typical rates and requirements? We've been in business for 8 years and have good credit.\n\nLooking forward to hearing from you.",
+    "analysis": {
+      "sentiment": "Highly Interested",
+      "urgency": "Immediate",
+      "buying_stage": "Hot Lead",
+      "key_points": [
+        "Active bidder on $3.5M Manhattan commercial electrical project",
+        "Current surety provider is unresponsive/slow",
+        "8 years in business with good credit profile",
+        "Immediate need for performance and payment bonds"
+      ],
+      "questions_asked": [
+        "Can you help us get bonded quickly?",
+        "What are your typical rates and requirements?"
+      ],
+      "pain_points": [
+        "Current surety being slow to respond",
+        "Time pressure with 2-week bid deadline",
+        "Risk of missing bid opportunity due to bonding delays"
+      ],
+      "project_details": {
+        "project_value": "$3.5M",
+        "timeline": "2 weeks to bid submission",
+        "bond_type": "performance and payment bonds"
+      },
+      "next_action": "Contact immediately to gather financial statements, prequalify, and begin underwriting process",
+      "priority": "High",
+      "suggested_reply": "I can absolutely help you secure performance and payment bonds for your Manhattan project within your 2-week timeline. Let's schedule a call today to review your financials and discuss our competitive rates - I'll need your last 3 years of financials and current work in progress to get started immediately."
+    }
+  },
+  {
+    "contractor": "Mattessich Iron, LLC",
+    "email": "mike@mattessichiron.com",
+    "response": "Hi,\n\nInteresting timing on your email. We just won a $2.8M structural steel contract for a new warehouse in Syracuse. The GC is requiring a performance bond within 30 days.\n\nCan you give me a quick overview of your process and what financial documentation you'd need? We're profitable but this would be our largest bonded project to date.\n\nMike",
+    "analysis": {
+      "sentiment": "Highly Interested",
+      "urgency": "High",
+      "buying_stage": "Hot Lead",
+      "key_points": [
+        "Just won a $2.8M structural steel contract",
+        "Performance bond required within 30 days",
+        "This would be their largest bonded project to date",
+        "Company is profitable",
+        "Actively requesting process overview and documentation requirements"
+      ],
+      "questions_asked": [
+        "Can you give me a quick overview of your process?",
+        "What financial documentation would you need?"
+      ],
+      "pain_points": [
+        "Tight 30-day deadline for bond requirement",
+        "Largest bonded project creates potential qualification concerns",
+        "Uncertainty about bonding process and requirements"
+      ],
+      "project_details": {
+        "project_value": "$2.8M",
+        "timeline": "30 days",
+        "bond_type": "performance bond"
+      },
+      "next_action": "Immediate response with process overview, documentation checklist, and request to schedule call within 24-48 hours to begin application process",
+      "priority": "High",
+      "suggested_reply": "Congratulations on winning the Syracuse warehouse project! Given your 30-day timeline, I'll send our streamlined process overview and documentation checklist within the hour. Can we schedule a brief call tomorrow to discuss your specific situation and expedite your performance bond application?"
+    }
+  },
+  {
+    "contractor": "Crossett Construction and Property Management LLC",
+    "email": "brandon@crossettproperties.com",
+    "response": "Thanks for the note. We're not actively pursuing bonded work right now - mostly doing smaller property management contracts. But we're planning to expand into larger government facility maintenance contracts in the next 6-9 months.\n\nCan you send me some information about your services so I can keep it on file? Would be good to connect when we're ready to make that move.",
+    "analysis": {
+      "sentiment": "Future Opportunity",
+      "urgency": "Low",
+      "buying_stage": "Future Pipeline",
+      "key_points": [
+        "Currently focused on smaller property management contracts",
+        "Planning expansion into larger government facility maintenance contracts",
+        "Timeline for expansion is 6-9 months",
+        "Proactively requesting information for future reference",
+        "Open to connecting when ready to pursue bonded work"
+      ],
+      "questions_asked": [
+        "Can you send me some information about your services so I can keep it on file?"
+      ],
+      "pain_points": [
+        "Will need bonding capability to pursue larger government contracts"
+      ],
+      "project_details": {
+        "project_value": "Not specified",
+        "timeline": "6-9 months",
+        "bond_type": "Not specified - likely performance bonds for government facility maintenance"
+      },
+      "next_action": "Send comprehensive service information packet and schedule follow-up contact in 4-5 months to check on expansion progress",
+      "priority": "Medium",
+      "suggested_reply": "I'll send you our complete service overview and government contracting guide today. I'll also set a reminder to reconnect with you in about 4 months to see how your expansion plans are progressing and discuss your specific bonding needs at that time."
+    }
+  },
+  {
+    "contractor": "Oehler Contracting and Consulting Inc.",
+    "email": "jon@oehler1.com",
+    "response": "We already have a bonding relationship established. Not looking to switch right now. Please remove us from your list.",
+    "analysis": {
+      "sentiment": "Not Interested",
+      "urgency": "None",
+      "buying_stage": "Disqualified",
+      "key_points": [
+        "Already has established bonding relationship",
+        "Not looking to switch providers currently",
+        "Explicitly requested removal from contact list"
+      ],
+      "questions_asked": [],
+      "pain_points": [],
+      "project_details": {
+        "project_value": "Not mentioned",
+        "timeline": "Not mentioned",
+        "bond_type": "Not mentioned"
+      },
+      "next_action": "Remove from active prospect list and add to suppression list. Create follow-up reminder for 12-18 months to check if circumstances have changed",
+      "priority": "Low",
+      "suggested_reply": "Thank you for letting us know, and we'll remove you from our contact list immediately. We'll keep your information on file in case your bonding needs change in the future, and wish you continued success with your projects."
+    }
+  },
+  {
+    "contractor": "Steven D. Kasavana, LLC",
+    "email": "steve@americanfoldingdoor.com",
+    "response": "This is spam. I didn't sign up for your emails. How did you get my contact information? Remove me immediately or I'll report this as unsolicited marketing.",
+    "analysis": {
+      "sentiment": "Complaint",
+      "urgency": "Immediate",
+      "buying_stage": "Disqualified",
+      "key_points": [
+        "Claims email is unsolicited spam",
+        "Demands immediate removal from mailing list",
+        "Threatens to report as unsolicited marketing",
+        "Questions legitimacy of contact source"
+      ],
+      "questions_asked": [
+        "How did you get my contact information?"
+      ],
+      "pain_points": [
+        "Receiving unwanted marketing communications",
+        "Lack of consent for email contact"
+      ],
+      "project_details": {
+        "project_value": "Not mentioned",
+        "timeline": "Not mentioned",
+        "bond_type": "Not mentioned"
+      },
+      "next_action": "Immediately remove from all mailing lists, document complaint, review lead source compliance, send removal confirmation",
+      "priority": "High",
+      "suggested_reply": "We sincerely apologize for the unwanted contact and have immediately removed your email from all our lists. We take compliance seriously and will review our lead source practices to prevent this from happening again."
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "poc_settings": {
+    "contractor_limit": 5,
+    "demo_email_recipients": [
+      "siva.cotipalli@yogyabano.com"
+    ],
+    "google_sheet_name": "KOG POC Contractors",
+    "source_files": [
+      "/Users/sivam1mac/Library/CloudStorage/GoogleDrive-siva@progrowth.services/My Drive/Client Projects/KOG International/New York City minority contractrors data base - Google Search.html",
+      "/Users/sivam1mac/Library/CloudStorage/GoogleDrive-siva@progrowth.services/My Drive/Client Projects/KOG International/SDVOB databases - Google Search.html"
+    ],
+    "target_databases": {
+      "nyc_sbs": {
+        "name": "NYC SBS Connect Directory",
+        "url": "https://sbsconnect.nyc.gov/certification-directory-search/",
+        "type": "MWBE",
+        "target_count": 30
+      },
+      "va_vetbiz": {
+        "name": "VA VetBiz Directory",
+        "url": "https://eauth.va.gov/accessva/about/vems",
+        "type": "SDVOB",
+        "target_count": 20
+      },
+      "nys_mwbe": {
+        "name": "NYS Certified MWBE Directory",
+        "url": "https://ny.newnycontracts.com/",
+        "type": "MWBE",
+        "target_count": 20
+      }
+    },
+    "google_sheet_url": "https://docs.google.com/spreadsheets/d/1-YNDOL-fRjlVZvAIpr-eMn7LVK2QtkIEqE141avzMBc/edit?usp=sharing"
+  },
+  "enrichment_settings": {
+    "max_content_chars": 50000,
+    "checkpoint_interval": 10,
+    "retry_attempts": 3
+  },
+  "email_settings": {
+    "utm_source": "poc_demo",
+    "utm_campaign": "kog_bonds_demo",
+    "demo_mode": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "ny_state_settings": {
+    "base_url": "https://wwe2.osc.state.ny.us/transparency/contracts/contractresults.cfm",
+    "max_pages": 10,
+    "checkpoint_interval": 5,
+    "rate_limit_seconds": 2,
+    "construction_keywords": [
+      "construction", "building", "renovation", "demolition",
+      "infrastructure", "highway", "bridge", "road",
+      "plumbing", "electrical", "hvac", "mechanical",
+      "concrete", "masonry", "carpentry", "roofing",
+      "excavation", "grading", "site work", "paving"
+    ],
+    "min_contract_value": 100000
+  },
+  "google_sheets": {
+    "credentials_path": "/Users/sivam1mac/service_account_credentials.json",
+    "sheet_url": "https://docs.google.com/spreadsheets/d/1-YNDOL-fRjlVZvAIpr-eMn7LVK2QtkIEqE141avzMBc/edit",
+    "sheet_name": "Sheet1"
+  },
+  "enrichment": {
+    "auto_enrich": true,
+    "max_contractors_to_enrich": 20
+  }
+}

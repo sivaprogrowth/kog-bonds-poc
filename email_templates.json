@@ -1,0 +1,36 @@
+{
+  "templates": [
+    {
+      "name": "tier_1_template",
+      "tier": 1,
+      "score_range": [70, 100],
+      "subject_template": "Maximizing {{certification_type}} Opportunities with Enhanced Bonding Capacity",
+      "body_template": "Hi {{decision_maker_name}},\n\nI came across {{company_name}} in the {{certification_type}} directory and was impressed by your work in {{specialties}}.\n\nAs a {{certification_type}}-certified contractor, you have access to set-aside contracts and government opportunities that many don't. However, bonding capacity can often be the limiting factor in bidding on larger projects.\n\nKOG Bonds specializes in helping certified contractors like you secure the surety capacity needed to capitalize on these opportunities - without excessive collateral requirements that can strain cash flow.\n\nWe've helped similar {{certification_type}} contractors increase their bonding limits by 2-3x, enabling them to bid on projects in the {{project_value_range}} range they previously couldn't qualify for.\n\nWould a brief 15-minute conversation make sense to explore how we might support {{company_name}}'s growth plans?\n\nBest regards,\nKOG Bonds Team\n\n[Physical Address]\n[Contact Information]",
+      "personalization_prompt": "Create a highly personalized opening for this Tier 1 contractor. Reference specific details about their business, recent projects, or specialties. Make it feel like genuine research, not automated. Keep the opening 2-3 sentences."
+    },
+    {
+      "name": "tier_2_template",
+      "tier": 2,
+      "score_range": [50, 69],
+      "subject_template": "Growing Your {{certification_type}} Business Beyond Current Bonding Limits",
+      "body_template": "Hi {{decision_maker_name}},\n\nAs a {{certification_type}}-certified contractor in {{location}}, you're positioned to pursue high-value government contracts. Many certified businesses we work with find that bonding capacity becomes a growth constraint.\n\nWe've created a guide specifically for {{certification_type}} contractors on navigating surety bonding for larger projects. Key topics include:\n\n• Understanding bonding capacity requirements for federal set-asides\n• Alternative approaches when traditional collateral is limited\n• Strategies to qualify for 2-3x your current bonding limit\n\nWould this resource be useful for {{company_name}}'s planning?\n\nI'd be happy to share it and answer any questions about how bonding works for certified contractors pursuing {{specialties}} projects.\n\nBest regards,\nKOG Bonds Team",
+      "personalization_prompt": "Create a moderately personalized opening that shows you understand their business type and location. Reference their certification status and general business area. Keep it professional but warm."
+    },
+    {
+      "name": "tier_3_template",
+      "tier": 3,
+      "score_range": [30, 49],
+      "subject_template": "Bonding Resources for {{certification_type}} Contractors",
+      "body_template": "Hi {{decision_maker_name}},\n\nQuick note - KOG Bonds provides surety bond solutions specifically designed for {{certification_type}}-certified construction contractors pursuing government work.\n\nIf bonding capacity ever becomes a constraint as you grow, we're here to help.\n\nWe've created a free resource library covering:\n• Bonding 101 for certified contractors\n• Understanding set-aside opportunities\n• Preparing for bonding applications\n\nFeel free to access these resources at [link].\n\nBest regards,\nKOG Bonds Team\n\n---\nIf you'd prefer not to receive these resources, please reply and we'll remove you immediately.",
+      "personalization_prompt": "Create a brief, respectful opening that acknowledges their certification status. Keep it simple and non-pushy. 1-2 sentences only."
+    }
+  ],
+  "variable_mappings": {
+    "certification_type": "Certification_Type field from database (MWBE/SDVOB/MBE/WBE)",
+    "company_name": "Company_Name field",
+    "decision_maker_name": "Decision_Maker_Names field or 'Business Owner' as fallback",
+    "specialties": "Specialties field",
+    "location": "City, State",
+    "project_value_range": "Based on Revenue_Estimate: $200M+ = '$50M-$100M projects', $100M-$200M = '$20M-$50M projects', $50M-$100M = '$10M-$20M projects'"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "drip_sequence": {
+    "email_1": {
+      "name": "Problem Identification - Pain Sniffing",
+      "day": 0,
+      "subject_variants": [
+        "{{certification_type}} contractor missing $2M+ projects?",
+        "Bonding deadline killed your last big bid?",
+        "{{Company_Name}} - bonding bottleneck?"
+      ],
+      "body_template": "Hi {{decision_maker_name}},\n\nRandom question - have you had to pass on larger government contracts because you couldn't get bonded in time?\n\nI work with {{certification_type}} contractors in {{location}} who run into the same wall: they're qualified for {{project_value_range}} projects, but their current surety either moves too slow or won't increase their capacity.\n\nHere's what usually happens:\n\nA $2.3M VA facility contract comes up. You're the perfect fit - {{certification_description}}, local presence, proven track record in {{specialties}}. But you can't get the performance bond approved before the deadline. Contract goes to a larger, non-{{certification_type}} firm.\n\nIt's not a capability problem. It's a bonding bottleneck.\n\nIf this sounds familiar, I'll send you something useful tomorrow.\n\n{{sender_name}}\nKOG Bonds",
+      "personalization_fields": [
+        "decision_maker_name",
+        "certification_type",
+        "location",
+        "project_value_range",
+        "certification_description",
+        "specialties",
+        "sender_name"
+      ],
+      "max_words": 150,
+      "personalization_instructions": "Use conversational tone. Start with a specific pain point question. Reference their actual location and specialty from enrichment data."
+    },
+    "email_2": {
+      "name": "Solution - Differentiated Approach",
+      "day": 3,
+      "subject": "Re: {{Company_Name}} - bonding bottleneck?",
+      "body_template": "Hi {{decision_maker_name}},\n\nYesterday I mentioned the bonding bottleneck many {{certification_type}} contractors face.\n\nHere's how KOG Bonds is different:\n\n**1. We understand {{certification_type}} value**\nMost sureties see {{certification_description}} as a checkbox. We see it as proof of discipline, reliability, and execution - exactly what bonding is about. Your {{certification_asset}} works FOR you, not against you.\n\n**2. We move fast**\nStandard bonding: 6-8 weeks, maybe longer. Our process: 7-14 days for most {{certification_type}} contractors. Because we've done this 40+ times, we know what underwriters need upfront.\n\n**3. Lower collateral requirements**\nTypical surety wants 15-20% collateral. We've gotten {{certification_type}} contractors approved at 5-10% because we make the case based on your track record, not just your balance sheet.\n\nResult: {{Company_Name}} could bid on projects you're currently passing on.\n\nWant to see if this applies to your situation? I'll send a real example tomorrow.\n\n{{sender_name}}\nKOG Bonds\n{{phone_number}}",
+      "personalization_fields": [
+        "Company_Name",
+        "decision_maker_name",
+        "certification_type",
+        "certification_description",
+        "certification_asset",
+        "sender_name",
+        "phone_number"
+      ],
+      "max_words": 175,
+      "personalization_instructions": "Focus on differentiation. Use bold formatting for key points. Reference 'yesterday' to create sequence continuity."
+    },
+    "email_3": {
+      "name": "Case Study - Concrete Proof",
+      "day": 7,
+      "subject_variants": [
+        "{{certification_type}} contractor: $300K → $2.1M in 18 months",
+        "Real example (bonding)",
+        "Case study: {{similar_specialty}}"
+      ],
+      "body_template": "Hi {{decision_maker_name}},\n\nPromised example:\n\n**{{case_study_location}} {{certification_type}} {{case_study_specialty}} Contractor (similar to {{Company_Name}})**\n\n**Before KOG Bonds:**\n- Revenue: ~{{case_study_before_revenue}}/year\n- Bonding capacity: {{case_study_before_capacity}} max\n- Collateral required: 15% ({{case_study_before_collateral}} tied up)\n- Typical bond approval: 45-60 days\n- Projects lost to timing: 2-3 per year\n\n**After KOG Bonds ({{case_study_timeframe}}):**\n- Revenue: {{case_study_after_revenue}}/year\n- Bonding capacity: {{case_study_after_capacity}} aggregate\n- Collateral required: 8% ({{case_study_after_collateral}} vs {{case_study_old_collateral}} at old rate)\n- Bond approval: 10-14 days average\n- Projects won: {{case_study_projects}}\n\n**The difference:** They could finally bid on the projects they were qualified for. And because bonds came through faster, they didn't miss deadlines.\n\nNot saying {{Company_Name}} will see identical results - every contractor is different. But if you're qualified for larger {{specialties}} projects and bonding is the constraint, we should talk.\n\n15-minute call this week?\n\n{{sender_name}}\nKOG Bonds\n{{calendly_link}}\n{{phone_number}}",
+      "case_study_database": {
+        "electrical": {
+          "specialty": "Electrical Contracting",
+          "location": "Phoenix",
+          "before_revenue": "$300K",
+          "before_capacity": "$500K",
+          "before_collateral": "$75K",
+          "after_revenue": "$2.1M",
+          "after_capacity": "$5M",
+          "after_collateral": "$168K",
+          "old_collateral": "$750K",
+          "timeframe": "18 months",
+          "projects": "VA hospital electrical ($1.8M), municipal building retrofit ($900K), federal facility upgrade ($650K)"
+        },
+        "structural": {
+          "specialty": "Structural Steel",
+          "location": "Dallas",
+          "before_revenue": "$450K",
+          "before_capacity": "$750K",
+          "before_collateral": "$112K",
+          "after_revenue": "$2.8M",
+          "after_capacity": "$7M",
+          "after_collateral": "$224K",
+          "old_collateral": "$1.05M",
+          "timeframe": "24 months",
+          "projects": "Federal bridge project ($2.2M), commercial building structural steel ($1.5M), municipal parking structure ($980K)"
+        },
+        "general": {
+          "specialty": "General Contracting",
+          "location": "Atlanta",
+          "before_revenue": "$600K",
+          "before_capacity": "$1M",
+          "before_collateral": "$150K",
+          "after_revenue": "$3.5M",
+          "after_capacity": "$8M",
+          "after_collateral": "$280K",
+          "old_collateral": "$1.2M",
+          "timeframe": "18 months",
+          "projects": "VA facility construction ($2.1M), military base renovation ($1.8M), federal office building ($1.2M)"
+        },
+        "highway": {
+          "specialty": "Highway Construction",
+          "location": "Orlando",
+          "before_revenue": "$800K",
+          "before_capacity": "$1.5M",
+          "before_collateral": "$225K",
+          "after_revenue": "$4.2M",
+          "after_capacity": "$10M",
+          "after_collateral": "$336K",
+          "old_collateral": "$1.5M",
+          "timeframe": "20 months",
+          "projects": "State highway resurfacing ($3.1M), federal bridge repair ($2.5M), municipal roadwork ($1.8M)"
+        },
+        "construction": {
+          "specialty": "Construction Services",
+          "location": "Boston",
+          "before_revenue": "$500K",
+          "before_capacity": "$800K",
+          "before_collateral": "$120K",
+          "after_revenue": "$2.5M",
+          "after_capacity": "$6M",
+          "after_collateral": "$200K",
+          "old_collateral": "$900K",
+          "timeframe": "22 months",
+          "projects": "VA medical facility ($1.9M), federal courthouse renovation ($1.6M), municipal building upgrades ($1.1M)"
+        }
+      },
+      "personalization_fields": [
+        "Company_Name",
+        "decision_maker_name",
+        "certification_type",
+        "similar_specialty",
+        "specialties",
+        "sender_name",
+        "phone_number",
+        "calendly_link"
+      ],
+      "max_words": 200,
+      "personalization_instructions": "Match case study specialty to contractor's actual specialty. Use before/after structure with specific numbers. Soft CTA at end."
+    },
+    "email_4": {
+      "name": "Meeting Booking - Final CTA",
+      "day": 14,
+      "subject_variants": [
+        "Last note (bonding capacity)",
+        "Quick question about {{Company_Name}}",
+        "Still interested?"
+      ],
+      "body_template": "Hi {{decision_maker_name}},\n\nLast few emails I covered:\n1. The bonding bottleneck {{certification_type}} contractors face\n2. How KOG Bonds handles it differently (faster, lower collateral, {{certification_type}}-focused)\n3. Real example: {{case_study_summary}}\n\nIf {{Company_Name}} is:\n- Qualified for larger government contracts but bonding is the limiting factor\n- Frustrated with slow approval timelines\n- Tired of excessive collateral requirements\n\n...then a 15-minute call makes sense.\n\nI'll show you:\n- What bonding capacity you could likely qualify for (based on your current financials)\n- Timeline to get approved\n- Collateral requirements\n\nNo pressure - if bonding isn't a constraint for you right now, no worries. But if it is, this call could be worth {{potential_value}} in new project opportunities this year.\n\n{{calendly_link}}\n\nOr reply with a good time and I'll send an invite.\n\n{{sender_name}}\nKOG Bonds\n{{phone_number}}\n{{email}}",
+      "personalization_fields": [
+        "Company_Name",
+        "decision_maker_name",
+        "certification_type",
+        "case_study_summary",
+        "potential_value",
+        "sender_name",
+        "phone_number",
+        "email",
+        "calendly_link"
+      ],
+      "max_words": 175,
+      "personalization_instructions": "Recap all previous emails. Clear qualifying criteria. Specific deliverables from call. Value quantification. Two CTAs (link + reply). Permission to opt out."
+    }
+  },
+  "timing_config": {
+    "email_1_delay_hours": 0,
+    "email_2_delay_hours": 72,
+    "email_3_delay_hours": 96,
+    "email_4_delay_hours": 168
+  },
+  "sender_info": {
+    "sender_name": "Sarah Chen",
+    "phone_number": "(555) 123-4567",
+    "email": "sarah@kogbonds.com",
+    "calendly_link": "https://calendly.com/kogbonds/15min"
+  },
+  "certification_mappings": {
+    "MWBE": {
+      "description": "minority and women-owned",
+      "asset": "certification and diverse ownership"
+    },
+    "SDVOB": {
+      "description": "service-disabled veteran-owned",
+      "asset": "service record"
+    },
+    "MBE": {
+      "description": "minority-owned",
+      "asset": "diverse ownership"
+    },
+    "WBE": {
+      "description": "women-owned",
+      "asset": "diverse ownership"
+    }
+  },
+  "project_value_ranges": {
+    "Tier 1": "$1M-$5M",
+    "Tier 2": "$500K-$2M",
+    "Tier 3": "$100K-$500K"
+  },
+  "potential_value_by_tier": {
+    "Tier 1": "$500K-$2M",
+    "Tier 2": "$200K-$500K",
+    "Tier 3": "$100K-$300K"
+  }
+}

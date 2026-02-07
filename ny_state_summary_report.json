@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-07T19:02:05.032318",
+  "statistics": {
+    "total_contracts": 86855,
+    "filtered_contracts": 873,
+    "unique_vendors": 50,
+    "new_contractors": 50,
+    "total_contract_value": 8943889052.049997
+  },
+  "configuration": {
+    "max_pages": 10,
+    "min_contract_value": 100000,
+    "auto_enrich": true
+  }
+}

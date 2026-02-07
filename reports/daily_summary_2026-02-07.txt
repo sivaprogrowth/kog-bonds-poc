@@ -1,0 +1,47 @@
+Subject: 📊 KOG Bonds - Daily Campaign Summary - Feb 07, 2026
+
+
+Good morning!
+
+Here's your daily KOG Bonds campaign summary for Saturday, February 07, 2026:
+
+═══════════════════════════════════════
+CAMPAIGN OVERVIEW
+═══════════════════════════════════════
+
+Total Contractors: 63
+├─ Enriched: 0 (0.0%)
+├─ Emails Sent: 0
+├─ Responses Received: 0
+└─ Active Sequences: 0
+
+📈 Response Rate: 0.0%
+
+═══════════════════════════════════════
+BREAKDOWN BY TIER
+═══════════════════════════════════════
+
+Tier 1 (High Value): 60 contractors
+  └─ Responses: 0 (0.0%)
+
+Tier 2 (Medium Value): 2 contractors
+  └─ Responses: 0 (0.0%)
+
+Tier 3 (Standard): 1 contractors
+  └─ Responses: 0 (0.0%)
+
+═══════════════════════════════════════
+QUICK LINKS
+═══════════════════════════════════════
+
+📊 Google Sheet: https://docs.google.com/spreadsheets/d/1-YNDOL-fRjlVZvAIpr-eMn7LVK2QtkIEqE141avzMBc/edit
+
+📧 Smartlead Campaign: https://app.smartlead.ai/campaign/3
+
+═══════════════════════════════════════
+
+Have a great day!
+
+---
+Automated report from KOG Bonds Agent
+Generated at 10:46 PM 

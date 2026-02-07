@@ -1,0 +1,103 @@
+[
+  {
+    "row": 2,
+    "company": "PowerOne Electrical Contracting Inc.",
+    "data": {
+      "revenue_estimate": "$1M-$5M",
+      "employee_count_estimate": "10-25",
+      "bonding_potential": "High",
+      "qualification_score": 85,
+      "tier_classification": "Tier 1 (70-100)",
+      "key_strengths": [
+        "Diversified electrical specialization across commercial, residential, and industrial sectors",
+        "Located in major NYC metropolitan market with high construction activity"
+      ],
+      "bonding_opportunities": [
+        "Commercial electrical projects for office buildings and retail developments",
+        "Industrial electrical installations for manufacturing and warehouse facilities",
+        "Municipal and government electrical contracts in NYC area"
+      ],
+      "reasoning": "High score due to SDVOB certification (+20), strong specialization match with electrical contracting being essential for most construction projects (+25), premium NYC market location (+18), and estimated mid-size capacity suggesting established operations with growth potential (+22). Electrical contractors have consistent bonding demand across all construction sectors."
+    }
+  },
+  {
+    "row": 3,
+    "company": "Crossett Construction and Property Management LLC",
+    "data": {
+      "revenue_estimate": "$500K-$2M",
+      "employee_count_estimate": "1-10",
+      "bonding_potential": "Medium",
+      "qualification_score": 55,
+      "tier_classification": "Tier 2 (50-69)",
+      "key_strengths": [
+        "SDVOB certification provides contracting advantages",
+        "Property management expertise transferable to facility maintenance contracts"
+      ],
+      "bonding_opportunities": [
+        "Government facility maintenance and janitorial services",
+        "Small-scale property improvement and renovation projects"
+      ],
+      "reasoning": "Score breakdown: SDVOB cert (+20), moderate specialization match (+15) - property management skills apply to facility contracts, decent market size (+10) - Syracuse is mid-sized city, small company capacity (+10). Tier 2 due to limited construction experience but solid foundation for growth in government contracting."
+    }
+  },
+  {
+    "row": 4,
+    "company": "Mattessich Iron, LLC",
+    "data": {
+      "revenue_estimate": "$1M-$5M",
+      "employee_count_estimate": "10-25",
+      "bonding_potential": "High",
+      "qualification_score": 75,
+      "tier_classification": "Tier 1 (70-100)",
+      "key_strengths": [
+        "High-demand specialty in structural steel",
+        "SDVOB certification for government contracts"
+      ],
+      "bonding_opportunities": [
+        "Government infrastructure projects",
+        "Commercial building construction"
+      ],
+      "reasoning": "Strong score due to SDVOB certification (+20), high-demand structural steel specialty (+25), New York market presence (+15), and estimated mid-size capacity (+15). Structural steel contractors typically require significant bonding for projects."
+    }
+  },
+  {
+    "row": 5,
+    "company": "Oehler Contracting and Consulting Inc.",
+    "data": {
+      "revenue_estimate": "$1M-$5M",
+      "employee_count_estimate": "10-25",
+      "bonding_potential": "High",
+      "qualification_score": 75,
+      "tier_classification": "Tier 1 (70-100)",
+      "key_strengths": [
+        "SDVOB certification provides competitive advantage for government contracts",
+        "Located in high-demand NYC market with extensive construction activity"
+      ],
+      "bonding_opportunities": [
+        "Federal construction projects requiring SDVOB participation",
+        "NYC municipal infrastructure and building projects"
+      ],
+      "reasoning": "Strong score driven by SDVOB status (+20), excellent specialization in construction services (+25), prime NYC location (+18), and moderate company size suggesting established operations (+12). Construction specialty aligns perfectly with surety bonding needs, and NYC market offers abundant opportunities."
+    }
+  },
+  {
+    "row": 6,
+    "company": "Steven D. Kasavana, LLC dba American Folding Door",
+    "data": {
+      "revenue_estimate": "$250K-$1M",
+      "employee_count_estimate": "1-10",
+      "bonding_potential": "Low",
+      "qualification_score": 45,
+      "tier_classification": "Tier 3 (30-49)",
+      "key_strengths": [
+        "SDVOB certification provides competitive advantage",
+        "Specialized niche in accordion doors with focused expertise"
+      ],
+      "bonding_opportunities": [
+        "Small commercial interior fit-out projects",
+        "Residential construction subcontracting work"
+      ],
+      "reasoning": "Score reflects SDVOB certification (+20) but limited by very narrow specialization in distribution rather than installation (+5), small company size suggesting minimal bonding capacity (+10), and New York location advantage (+10). Distribution focus limits direct construction bonding opportunities compared to installation contractors."
+    }
+  }
+]
